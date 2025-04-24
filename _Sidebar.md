@@ -1,9 +1,13 @@
 # Table of Contents
-
 - [[Home]]
+- [[FAQ]]
 - [[Installation]]
 - [[Features]]
-- [[How to Use]]
-  - Data Explanation
-    - [[Driver Properties]]
-- [[Data Formatting]]
+- [[How it Works]]
+- How to Use
+  - [[Live Telemetry Data]]
+  - [[CSV Exporter]]
+  - [[Car Focus Data]]
+  - [[Data History]]
+- [[Data Explanation]]
+- [[TroubleShooting]]
