@@ -1,3 +1,8 @@
+<div align="right">
+    <h4>F1 Manager 2024 Logger</h1>
+    <img src="https://i.imgur.com/sHKYZTk.png" width="100">
+</div>
+
 # FAQ (Frequently Asked Questions)
 
 ## Table of Contents
